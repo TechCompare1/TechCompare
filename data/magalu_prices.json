@@ -1,7 +1,7 @@
 {
   "ps5slim": {
     "url": "https://www.magazinevoce.com.br/magazinetechcompare/console-playstation-5-edicao-digital-825gb-astro-bot-4-e-gran-turismo-7-sony/p/ac70gdd6je/ga/gap5/?seller_id=oficialamericanas",
-    "checkedAt": "2026-12-06T18:43:50.300134+00:00",
+    "checkedAt": "2026-12-07T23:49:39.913054+00:00",
     "price": "R$ 4.799,99",
     "numericPrice": 4799.99,
     "status": "ok",
@@ -9,24 +9,24 @@
   },
   "ps5slimdisc": {
     "url": "",
-    "checkedAt": "2026-12-06T18:43:52.812874+00:00",
+    "checkedAt": "2026-12-07T23:49:42.571326+00:00",
     "status": "missing_url"
   },
   "galaxya17": {
     "url": "https://www.magazinevoce.com.br/magazinetechcompare/smartphone-samsung-galaxy-a17-128gb-4gb-ram-preto/p/cd4575cad1/te/ga17/?seller_id=temdetudo1001",
-    "checkedAt": "2026-12-06T18:43:52.812887+00:00",
+    "checkedAt": "2026-12-07T23:49:42.571341+00:00",
     "price": "R$ 1.044,05",
     "numericPrice": 1044.05,
     "status": "ok"
   },
   "galaxya56": {
     "url": "",
-    "checkedAt": "2026-12-06T18:43:53.901851+00:00",
+    "checkedAt": "2026-12-07T23:49:44.424138+00:00",
     "status": "missing_url"
   },
   "ryzen5500": {
     "url": "https://www.magazinevoce.com.br/magazinetechcompare/processador-amd-ryzen-5-5500-3-6ghz-4-2ghz-max-turbo-socket-am4-cache-19mb-ddr4-sem-video-integrado-100-100000457box/p/bhhf5c0758/in/prsd/?seller_id=kometa",
-    "checkedAt": "2026-12-06T18:43:53.901867+00:00",
+    "checkedAt": "2026-12-07T23:49:44.424153+00:00",
     "price": "R$ 711,36",
     "numericPrice": 711.36,
     "status": "ok",
@@ -34,27 +34,27 @@
   },
   "ryzen77700x": {
     "url": "",
-    "checkedAt": "2026-12-06T18:43:54.884732+00:00",
+    "checkedAt": "2026-12-07T23:49:47.389272+00:00",
     "status": "missing_url"
   },
   "rtx4060": {
     "url": "",
-    "checkedAt": "2026-12-06T18:43:54.884745+00:00",
+    "checkedAt": "2026-12-07T23:49:47.389287+00:00",
     "status": "missing_url"
   },
   "rtx5060": {
     "url": "",
-    "checkedAt": "2026-12-06T18:43:54.884748+00:00",
+    "checkedAt": "2026-12-07T23:49:47.389291+00:00",
     "status": "missing_url"
   },
   "aoc24g4p": {
     "url": "",
-    "checkedAt": "2026-12-06T18:43:54.884751+00:00",
+    "checkedAt": "2026-12-07T23:49:47.389293+00:00",
     "status": "missing_url"
   },
   "kingstonnv2": {
     "url": "",
-    "checkedAt": "2026-12-06T18:43:54.884753+00:00",
+    "checkedAt": "2026-12-07T23:49:47.389295+00:00",
     "status": "missing_url"
   }
 }
