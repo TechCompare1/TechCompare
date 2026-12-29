@@ -1,61 +1,61 @@
 {
   "ps5slim": {
     "url": "https://www.magazinevoce.com.br/magazinetechcompare/console-playstation-5-edicao-digital-825gb-astro-bot-4-e-gran-turismo-7-sony/p/ac70gdd6je/ga/gap5/?seller_id=oficialamericanas",
-    "checkedAt": "2026-12-28T20:49:11.694790+00:00",
+    "checkedAt": "2026-12-29T18:01:23.930948+00:00",
     "price": "R$ 4.799,99",
     "numericPrice": 4799.99,
-    "status": "ok",
+    "status": "price_not_found",
     "error": "HTTP Error 404: Not Found"
   },
   "ps5slimdisc": {
     "url": "",
-    "checkedAt": "2026-12-28T20:49:13.289033+00:00",
+    "checkedAt": "2026-12-29T18:01:24.293799+00:00",
     "status": "missing_url"
   },
   "galaxya17": {
     "url": "https://www.magazinevoce.com.br/magazinetechcompare/smartphone-samsung-galaxy-a17-128gb-4gb-ram-preto/p/cd4575cad1/te/ga17/?seller_id=temdetudo1001",
-    "checkedAt": "2026-12-28T20:49:13.289049+00:00",
+    "checkedAt": "2026-12-29T18:01:24.293809+00:00",
     "price": "R$ 1.199,00",
     "numericPrice": 1199.0,
-    "status": "ok",
+    "status": "price_not_found",
     "error": "HTTP Error 404: Not Found"
   },
   "galaxya56": {
     "url": "",
-    "checkedAt": "2026-12-28T20:49:14.569729+00:00",
+    "checkedAt": "2026-12-29T18:01:24.452861+00:00",
     "status": "missing_url"
   },
   "ryzen5500": {
     "url": "https://www.magazinevoce.com.br/magazinetechcompare/processador-amd-ryzen-5-5500-3-6ghz-4-2ghz-max-turbo-socket-am4-cache-19mb-ddr4-sem-video-integrado-100-100000457box/p/bhhf5c0758/in/prsd/?seller_id=kometa",
-    "checkedAt": "2026-12-28T20:49:14.569746+00:00",
+    "checkedAt": "2026-12-29T18:01:24.452871+00:00",
     "price": "R$ 713,50",
     "numericPrice": 713.5,
-    "status": "ok",
+    "status": "price_not_found",
     "error": "The read operation timed out"
   },
   "ryzen77700x": {
     "url": "",
-    "checkedAt": "2026-12-28T20:49:16.559372+00:00",
+    "checkedAt": "2026-12-29T18:01:24.606562+00:00",
     "status": "missing_url"
   },
   "rtx4060": {
     "url": "",
-    "checkedAt": "2026-12-28T20:49:16.559389+00:00",
+    "checkedAt": "2026-12-29T18:01:24.606572+00:00",
     "status": "missing_url"
   },
   "rtx5060": {
     "url": "",
-    "checkedAt": "2026-12-28T20:49:16.559391+00:00",
+    "checkedAt": "2026-12-29T18:01:24.606575+00:00",
     "status": "missing_url"
   },
   "aoc24g4p": {
     "url": "",
-    "checkedAt": "2026-12-28T20:49:16.559393+00:00",
+    "checkedAt": "2026-12-29T18:01:24.606577+00:00",
     "status": "missing_url"
   },
   "kingstonnv2": {
     "url": "",
-    "checkedAt": "2026-12-28T20:49:16.559394+00:00",
+    "checkedAt": "2026-12-29T18:01:24.606578+00:00",
     "status": "missing_url"
   }
 }
